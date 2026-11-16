@@ -13,6 +13,7 @@ import ScrambleText from "@/components/ScrambleText"
 import Stats from "@/components/Stats"
 import Contributions from "@/components/Contributions"
 import PrivateWork from "@/components/PrivateWork"
+import DexNotch from "@/components/DexNotch"
 import SectionHead from "@/components/SectionHead"
 import { FEATURED_PROJECT_IDS, useProjects } from "@/lib/useProjects"
 import { FACTS, LINKS } from "@/lib/profile"
@@ -61,9 +62,15 @@ export default function Home() {
         </a>
       </section>
 
+      {/* dex-notch flagship */}
+      <section id="dex-notch" className="scroll-mt-20 py-24">
+        <SectionHead n="01" path="~/dex-notch --flagship" title="Dex Notch" />
+        <DexNotch />
+      </section>
+
       {/* about */}
       <section id="about" className="scroll-mt-20 py-24">
-        <SectionHead n="01" path="~/about" title="Numbers, not adjectives" />
+        <SectionHead n="02" path="~/about" title="Numbers, not adjectives" />
         <div className="grid gap-12 lg:grid-cols-2">
           <Reveal className="space-y-4 text-dim">
             <p>
@@ -106,7 +113,7 @@ export default function Home() {
 
       {/* newtonite spotlight */}
       <section id="newtonite" className="scroll-mt-20 py-24">
-        <SectionHead n="02" path="~/newtonite" title="Co-founder & CTO" />
+        <SectionHead n="03" path="~/newtonite" title="Co-founder & CTO" />
         <Reveal className="grid overflow-hidden border border-line bg-surface/60 md:grid-cols-[minmax(220px,300px)_1fr]">
           <div className="flex items-center justify-center border-b border-line bg-black p-8 md:border-b-0 md:border-r">
             <Image src="/newtonite.svg" alt="Newtonite logo: a serif N with a small atom" width={240} height={240} unoptimized className="h-auto w-full max-w-[240px]" />
@@ -142,13 +149,13 @@ export default function Home() {
 
       {/* skills */}
       <section id="skills" className="scroll-mt-20 py-24">
-        <SectionHead n="03" path="~/skills" title="Toolbox" />
+        <SectionHead n="04" path="~/skills" title="Toolbox" />
         <Toolbox />
       </section>
 
       {/* work */}
       <section id="work" className="scroll-mt-20 py-24">
-        <SectionHead n="04" path="~/projects --featured" title="Selected work" />
+        <SectionHead n="05" path="~/projects --featured" title="Selected work" />
         {projects?.length === 0 ? (
           <p className="text-dim">
             Couldn&apos;t reach GitHub right now. Browse on{" "}
@@ -162,13 +169,13 @@ export default function Home() {
 
       {/* activity */}
       <section id="activity" className="scroll-mt-20 py-24">
-        <SectionHead n="05" path="~/activity" title="Commit history" />
+        <SectionHead n="06" path="~/activity" title="Commit history" />
         <Reveal><Contributions /></Reveal>
       </section>
 
       {/* private work */}
       <section id="private" className="scroll-mt-20 py-24">
-        <SectionHead n="06" path="~/private" title="Closed-source work" />
+        <SectionHead n="07" path="~/private" title="Closed-source work" />
         <p className="mb-8 max-w-2xl text-dim">
           The bigger, longer builds don&apos;t live on my public GitHub. Listed here so they&apos;re not invisible; code and links are private.
         </p>
@@ -177,7 +184,7 @@ export default function Home() {
 
       {/* contact */}
       <section id="contact" className="scroll-mt-20 py-24">
-        <SectionHead n="07" path="~/contact" title="Let's build something" />
+        <SectionHead n="08" path="~/contact" title="Let's build something" />
         <Reveal className="flex flex-wrap gap-3">
           <a href={LINKS.github} target="_blank" rel="noopener noreferrer" className="btn"><Github size={15} /> github</a>
           <a href={LINKS.linkedin} target="_blank" rel="noopener noreferrer" className="btn"><Linkedin size={15} /> linkedin</a>
